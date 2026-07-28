@@ -7,7 +7,8 @@ import { setSelectedCategory } from '../assets/features/product/productSlice';
  const categories = [
 "Wszystkie produkty",
 "Złącza mosiężne",
-"Kanalizacja wewnętrzna"
+"Kanalizacja wewnętrzna",
+"Węże przyłączeniowe"
 ];
 function Home() {
   const dispatch = useDispatch();

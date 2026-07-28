@@ -29,6 +29,7 @@ import id26 from'../assets/imgs/id26.jpg';
 import id27 from'../assets/imgs/id27.jpg';
 import id28 from'../assets/imgs/id28.jpg';
 import id29 from'../assets/imgs/id29.jpg';
+import id30 from'../assets/imgs/id30.webp';
 const products = [
   { id: 1,
     title: "Czwórnik kolankowy PP",
@@ -300,6 +301,26 @@ const products = [
     image: id29,
     price: "14.45",
     category: "Złącza mosiężne",
+    producer:"Diamond"
+  },
+  { id: 30,
+    title: "Wąż przyłączeniowy do wody 1/2",
+    description: "Dostępne warianty 40 i 50cm",
+    image: id30,
+    variants: [
+      {
+        id: "small",
+        name: "1/2 40cm" ,
+        price: 9.10
+      },
+      {
+        id: "large",
+        name: "1/2 50cm",
+        price: 11.80
+      },
+     
+    ],
+    category: "Węże przyłączeniowe",
     producer:"Diamond"
   },
   //  { id: 30,
