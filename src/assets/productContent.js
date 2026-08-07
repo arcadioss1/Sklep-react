@@ -30,6 +30,26 @@ import id27 from'../assets/imgs/id27.jpg';
 import id28 from'../assets/imgs/id28.jpg';
 import id29 from'../assets/imgs/id29.jpg';
 import id30 from'../assets/imgs/id30.webp';
+import id31 from'../assets/imgs/id31.webp';
+import id32 from '../assets/imgs/id32.webp';
+import id33 from '../assets/imgs/id33.webp';
+import id34 from '../assets/imgs/id34.webp';
+import id35 from '../assets/imgs/id35.webp';
+import id36 from '../assets/imgs/id36.webp';
+import id37 from '../assets/imgs/id37.webp';
+import id38 from '../assets/imgs/id38.webp';
+import id39 from '../assets/imgs/id39.webp';
+import id40 from '../assets/imgs/id40.webp';
+import id41 from '../assets/imgs/id41.webp';
+import id42 from '../assets/imgs/id42.webp';
+import id43 from '../assets/imgs/id43.webp';
+import id44 from '../assets/imgs/id44.webp';
+import id45 from '../assets/imgs/id45.webp';
+import id46 from '../assets/imgs/id46.webp';
+import id47 from '../assets/imgs/id47.webp';
+import id48 from '../assets/imgs/id48.webp';
+import id49 from '../assets/imgs/id49.webp';
+import id50 from '../assets/imgs/id50.webp';
 const products = [
   { id: 1,
     title: "Czwórnik kolankowy PP",
@@ -323,6 +343,187 @@ const products = [
     category: "Węże przyłączeniowe",
     producer:"Diamond"
   },
+  { 
+  id: 31,
+  title: "Cu mufa 28x1",
+  description: "Mufa miedziana 28x1",
+  image: id31,
+  price: "18.11",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 32,
+  title: "Cu nypel 18x1/2 GZ",
+  description: "Nypel miedziany 18x1/2 GZ",
+  image: id32,
+  price: "6.41",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 33,
+  title: "Cu mufa 22x1/2 GW",
+  description: "Mufa miedziana 22x1/2 GW",
+  image: id33,
+  price: "13.27",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 34,
+  title: "Cu kolano 15x1/2 z łap.",
+  description: "Kolano miedziane 15x1/2 z łapą",
+  image: id34,
+  price: "7.68",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 35,
+  title: "Cu kolano 15x1/2 GW",
+  description: "Kolano miedziane 15x1/2 GW",
+  image: id35,
+  price: "7.90",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 36,
+  title: "Cu kolano 18x1/2 GZ",
+  description: "Kolano miedziane 18x1/2 GZ",
+  image: id36,
+  price: "13.92",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 37,
+  title: "Cu nypel 15x1/2 GZ",
+  description: "Nypel miedziany 15x1/2 GZ",
+  image: id37,
+  price: "4.96",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 38,
+  title: "Cu nypel 28x3/4 GZ",
+  description: "Nypel miedziany 28x3/4 GZ",
+  image: id38,
+  price: "17.81",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 39,
+  title: "Cu nypel 18x3/4 GZ",
+  description: "Nypel miedziany 18x3/4 GZ",
+  image: id39,
+  price: "6.80",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 40,
+  title: "Cu nypel 15x3/4 GZ",
+  description: "Nypel miedziany 15x3/4 GZ",
+  image: id40,
+  price: "8.84",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 41,
+  title: "Cu mufa 22x1",
+  description: "Mufa miedziana 22x1",
+  image: id41,
+  price: "14.17",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 42,
+  title: "Cu mufa 15x3/4 GW",
+  description: "Mufa miedziana 15x3/4 GW",
+  image: id42,
+  price: "17.23",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 43,
+  title: "Cu nypel 22x3/4 GZ",
+  description: "Nypel miedziany 22x3/4 GZ",
+  image: id43,
+  price: "8.68",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 44,
+  title: "Cu nypel 22x1 GZ",
+  description: "Nypel miedziany 22x1 GZ",
+  image: id44,
+  price: "9.50",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 45,
+  title: "Cu mufa 22x3/4 GW",
+  description: "Mufa miedziana 22x3/4 GW",
+  image: id45,
+  price: "11.30",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 46,
+  title: "Cu mufa  18x1/2 GW",
+  description: "Mufa miedziana 18x1/2 GW",
+  image: id46,
+  price: "9.23",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 47,
+  title: "Cu mufa 15x 1/2 GW",
+  description: "Mufa miedziana 15x1/2 GW",
+  image: id47,
+  price: "6.73",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 48,
+  title: "Cu nypel 28x1 GZ",
+  description: "Nypel miedziany 28x1 GZ",
+  image: id48,
+  price: "11.94",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 49,
+  title: "Cu mufa 28x3/4 GW",
+  description: "Mufa miedziana 28x3/4 GW",
+  image: id49,
+  price: "22.47",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+{ 
+  id: 50,
+  title: "Cu mufa 18x3/4 GW",
+  description: "Mufa miedziana 18x3/4 GW",
+  image: id50,
+  price: "16.41",
+  category: "Złącza miedziane",
+  producer: "Viega"
+},
+
   //  { id: 30,
   //   title: "Produkt testowy",
   //   description: "3/4 Nakrętno - wkrętne",

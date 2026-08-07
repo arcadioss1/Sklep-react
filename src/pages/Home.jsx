@@ -8,7 +8,8 @@ import { setSelectedCategory } from '../assets/features/product/productSlice';
 "Wszystkie produkty",
 "Złącza mosiężne",
 "Kanalizacja wewnętrzna",
-"Węże przyłączeniowe"
+"Węże przyłączeniowe",
+"Złącza miedziane"
 ];
 function Home() {
   const dispatch = useDispatch();
